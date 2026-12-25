@@ -1,0 +1,968 @@
+{
+ "aim_in": {
+  "file": "aim_in.webm",
+  "dur": 0.2036,
+  "gain": 0.0701,
+  "src": "Free Firearm Library D_14 + freesound CC0 97167"
+ },
+ "aim_out": {
+  "file": "aim_out.webm",
+  "dur": 0.1817,
+  "gain": 0.0625,
+  "src": "Free Firearm Library D_14 + freesound CC0 97171"
+ },
+ "amb_harbour": {
+  "file": "amb_harbour.webm",
+  "dur": 32.2,
+  "gain": 0.1111,
+  "loop": true,
+  "loopStart": 0.111125,
+  "loopEnd": 32.111125,
+  "src": "freesound CC0 179900, 179906, 207131, 254130, 323781, 364694, 399652, 73497, 75195 + synth: street echo"
+ },
+ "amb_inside": {
+  "file": "amb_inside.webm",
+  "dur": 24.2,
+  "gain": 0.0557,
+  "loop": true,
+  "loopStart": 0.148875,
+  "loopEnd": 24.148875,
+  "src": "freesound CC0 179900, 179906, 207131, 254130, 29530, 323781, 364694, 399652, 73497, 75195 + synth: noise, street echo"
+ },
+ "amb_wind": {
+  "file": "amb_wind.webm",
+  "dur": 24.2,
+  "gain": 0.0883,
+  "loop": true,
+  "loopStart": 0.02475,
+  "loopEnd": 24.02475,
+  "src": "freesound CC0 113173, 29530, 45642"
+ },
+ "ammo_pickup": {
+  "file": "ammo_pickup.webm",
+  "dur": 0.317,
+  "gain": 0.1976,
+  "src": "Free Firearm Library D_4 + freesound CC0 337233"
+ },
+ "armor_on": {
+  "file": "armor_on.webm",
+  "dur": 1.0508,
+  "gain": 0.2488,
+  "src": "Free Firearm Library D_14 + freesound CC0 252256, 264653, 97167 + Kenney impactPlank_medium_001"
+ },
+ "bell_far": {
+  "file": "bell_far.webm",
+  "dur": 4.5718,
+  "gain": 0.1399,
+  "src": "freesound CC0 57070 + synth: street echo"
+ },
+ "bolt_back": {
+  "file": "bolt_back.webm",
+  "dur": 0.3015,
+  "gain": 0.2488,
+  "src": "Free Firearm Library D_9"
+ },
+ "bolt_fwd": {
+  "file": "bolt_fwd.webm",
+  "dur": 0.1837,
+  "gain": 0.3132,
+  "src": "Free Firearm Library D_13"
+ },
+ "casing_stone_1": {
+  "file": "casing_stone_1.webm",
+  "dur": 0.7094,
+  "gain": 0.1627,
+  "src": "freesound CC0 337233"
+ },
+ "casing_stone_2": {
+  "file": "casing_stone_2.webm",
+  "dur": 0.6355,
+  "gain": 0.2034,
+  "src": "freesound CC0 337233"
+ },
+ "casing_stone_3": {
+  "file": "casing_stone_3.webm",
+  "dur": 0.6979,
+  "gain": 0.093,
+  "src": "freesound CC0 337233"
+ },
+ "casing_stone_4": {
+  "file": "casing_stone_4.webm",
+  "dur": 0.7299,
+  "gain": 0.1245,
+  "src": "freesound CC0 337233"
+ },
+ "casing_wood_1": {
+  "file": "casing_wood_1.webm",
+  "dur": 0.2673,
+  "gain": 0.1404,
+  "src": "freesound CC0 337233, 406273, 406275"
+ },
+ "casing_wood_2": {
+  "file": "casing_wood_2.webm",
+  "dur": 0.1946,
+  "gain": 0.1107,
+  "src": "freesound CC0 337233, 406272, 406275"
+ },
+ "cloth_1": {
+  "file": "cloth_1.webm",
+  "dur": 0.3945,
+  "gain": 0.06,
+  "src": "freesound CC0 97167"
+ },
+ "cloth_2": {
+  "file": "cloth_2.webm",
+  "dur": 0.3261,
+  "gain": 0.1049,
+  "src": "freesound CC0 97167"
+ },
+ "cloth_3": {
+  "file": "cloth_3.webm",
+  "dur": 0.4333,
+  "gain": 0.0736,
+  "src": "freesound CC0 97171"
+ },
+ "cloth_4": {
+  "file": "cloth_4.webm",
+  "dur": 0.3252,
+  "gain": 0.0826,
+  "src": "freesound CC0 264653"
+ },
+ "door_close_1": {
+  "file": "door_close_1.webm",
+  "dur": 0.5274,
+  "gain": 0.3076,
+  "src": "freesound CC0 402523"
+ },
+ "door_close_2": {
+  "file": "door_close_2.webm",
+  "dur": 0.5635,
+  "gain": 0.5055,
+  "src": "Free Firearm Library M_7 + freesound CC0 394909, 413272"
+ },
+ "door_creak": {
+  "file": "door_creak.webm",
+  "dur": 1.6017,
+  "gain": 0.157,
+  "src": "freesound CC0 233292, 389698"
+ },
+ "door_open_1": {
+  "file": "door_open_1.webm",
+  "dur": 0.9307,
+  "gain": 0.3084,
+  "src": "Free Firearm Library M_2 + freesound CC0 389698, 402523, 97167 + synth: low thump"
+ },
+ "door_open_2": {
+  "file": "door_open_2.webm",
+  "dur": 0.5499,
+  "gain": 0.2526,
+  "src": "Free Firearm Library M_2 + freesound CC0 389698, 394909, 97167 + synth: low thump"
+ },
+ "draw_1": {
+  "file": "draw_1.webm",
+  "dur": 0.5075,
+  "gain": 0.1821,
+  "src": "freesound CC0 264653, 405043, 97167 + Kenney impactMetal_light_000"
+ },
+ "draw_2": {
+  "file": "draw_2.webm",
+  "dur": 0.5005,
+  "gain": 0.1075,
+  "src": "freesound CC0 405043, 60381, 97167 + Kenney impactMetal_light_001"
+ },
+ "dry_fire": {
+  "file": "dry_fire.webm",
+  "dur": 0.0813,
+  "gain": 0.1761,
+  "src": "Free Firearm Library D_16"
+ },
+ "ear_ring": {
+  "file": "ear_ring.webm",
+  "dur": 3.7574,
+  "gain": 0.1399,
+  "src": "synth: noise, tones"
+ },
+ "flash_bang": {
+  "file": "flash_bang.webm",
+  "dur": 0.835,
+  "gain": 0.8827,
+  "src": "Free Firearm Library X_40, X_41 + freesound CC0 271979, 415333 + synth: blast tail, low thump"
+ },
+ "fog_near": {
+  "file": "fog_near.webm",
+  "dur": 22.2,
+  "gain": 0.1399,
+  "loop": true,
+  "loopStart": 0.085667,
+  "loopEnd": 22.085667,
+  "src": "freesound CC0 256862, 26189, 410369 + synth: noise"
+ },
+ "frag_explode_1": {
+  "file": "frag_explode_1.webm",
+  "dur": 1.7242,
+  "gain": 0.9809,
+  "src": "Free Firearm Library M_26P, N_30P, X_30 + freesound CC0 271979, 321143, 369981, 415333 + synth: blast tail, low thump"
+ },
+ "frag_explode_2": {
+  "file": "frag_explode_2.webm",
+  "dur": 1.6322,
+  "gain": 1.0,
+  "src": "Free Firearm Library M_26P, N_30P, X_30 + freesound CC0 271979, 321143, 369981, 415333 + synth: blast tail, low thump"
+ },
+ "frag_explode_far": {
+  "file": "frag_explode_far.webm",
+  "dur": 2.177,
+  "gain": 0.7012,
+  "src": "Free Firearm Library M_26P, N_30P, X_30 + freesound CC0 271979, 321143, 369981, 415333 + synth: blast tail, low thump, street echo"
+ },
+ "gannet_1": {
+  "file": "gannet_1.webm",
+  "dur": 0.3254,
+  "gain": 0.6954,
+  "src": "Free Firearm Library D_12, D_24P, D_27, D_32P, M_26P + synth: blast tail, low thump"
+ },
+ "gannet_2": {
+  "file": "gannet_2.webm",
+  "dur": 0.321,
+  "gain": 0.6414,
+  "src": "Free Firearm Library D_12, D_24P, D_27, D_32P, M_26P + synth: blast tail, low thump"
+ },
+ "gannet_3": {
+  "file": "gannet_3.webm",
+  "dur": 0.327,
+  "gain": 0.5651,
+  "src": "Free Firearm Library D_12, D_24P, D_27, D_32P, M_26P + synth: blast tail, low thump"
+ },
+ "gannet_4": {
+  "file": "gannet_4.webm",
+  "dur": 0.3315,
+  "gain": 0.605,
+  "src": "Free Firearm Library D_12, D_24P, D_27, D_32P, M_26P + synth: blast tail, low thump"
+ },
+ "gannet_far_1": {
+  "file": "gannet_far_1.webm",
+  "dur": 1.0811,
+  "gain": 0.3985,
+  "src": "Free Firearm Library D_24P + synth: low thump, street echo"
+ },
+ "gannet_far_2": {
+  "file": "gannet_far_2.webm",
+  "dur": 1.0439,
+  "gain": 0.3902,
+  "src": "Free Firearm Library D_24P + synth: low thump, street echo"
+ },
+ "gannet_tail_out": {
+  "file": "gannet_tail_out.webm",
+  "dur": 1.2555,
+  "gain": 0.2217,
+  "src": "Free Firearm Library D_12, D_24P, D_27, D_32P, M_26P + synth: blast tail, low thump, street echo"
+ },
+ "grenade_bounce_1": {
+  "file": "grenade_bounce_1.webm",
+  "dur": 0.2561,
+  "gain": 0.3152,
+  "src": "freesound CC0 14060, 369981, 386196 + synth: low thump"
+ },
+ "grenade_bounce_2": {
+  "file": "grenade_bounce_2.webm",
+  "dur": 0.2505,
+  "gain": 0.3404,
+  "src": "freesound CC0 14060, 369981, 386196 + synth: low thump"
+ },
+ "grenade_bounce_3": {
+  "file": "grenade_bounce_3.webm",
+  "dur": 0.2816,
+  "gain": 0.2863,
+  "src": "freesound CC0 14060, 369981, 386196 + synth: low thump"
+ },
+ "gull_1": {
+  "file": "gull_1.webm",
+  "dur": 1.7437,
+  "gain": 0.1698,
+  "src": "freesound CC0 73497"
+ },
+ "gull_2": {
+  "file": "gull_2.webm",
+  "dur": 1.6808,
+  "gain": 0.1355,
+  "src": "freesound CC0 75195"
+ },
+ "gull_3": {
+  "file": "gull_3.webm",
+  "dur": 2.5704,
+  "gain": 0.2376,
+  "src": "freesound CC0 207131"
+ },
+ "heal": {
+  "file": "heal.webm",
+  "dur": 1.7088,
+  "gain": 0.1976,
+  "src": "freesound CC0 378297, 422727, 97167, 97171"
+ },
+ "heartbeat": {
+  "file": "heartbeat.webm",
+  "dur": 2.04,
+  "gain": 0.2791,
+  "loop": true,
+  "loopStart": 0.1,
+  "loopEnd": 1.94,
+  "src": "freesound CC0 405705 + synth: low thump"
+ },
+ "heron_1": {
+  "file": "heron_1.webm",
+  "dur": 0.8812,
+  "gain": 0.8635,
+  "src": "Free Firearm Library M_20, M_21P, M_26P, W_24P + synth: blast tail, low thump"
+ },
+ "heron_2": {
+  "file": "heron_2.webm",
+  "dur": 0.9171,
+  "gain": 0.7168,
+  "src": "Free Firearm Library M_20, M_21P, M_26P, W_24P + synth: blast tail, low thump"
+ },
+ "heron_bolt_back": {
+  "file": "heron_bolt_back.webm",
+  "dur": 0.3018,
+  "gain": 0.2791,
+  "src": "Free Firearm Library M_4"
+ },
+ "heron_bolt_down": {
+  "file": "heron_bolt_down.webm",
+  "dur": 0.2372,
+  "gain": 0.2488,
+  "src": "Free Firearm Library M_7"
+ },
+ "heron_bolt_fwd": {
+  "file": "heron_bolt_fwd.webm",
+  "dur": 0.2887,
+  "gain": 0.2791,
+  "src": "Free Firearm Library M_6"
+ },
+ "heron_bolt_up": {
+  "file": "heron_bolt_up.webm",
+  "dur": 0.267,
+  "gain": 0.2488,
+  "src": "Free Firearm Library M_2"
+ },
+ "heron_far_1": {
+  "file": "heron_far_1.webm",
+  "dur": 1.5726,
+  "gain": 0.4891,
+  "src": "Free Firearm Library M_26P + synth: low thump, street echo"
+ },
+ "heron_far_2": {
+  "file": "heron_far_2.webm",
+  "dur": 1.5011,
+  "gain": 0.5038,
+  "src": "Free Firearm Library W_24P + synth: low thump, street echo"
+ },
+ "heron_tail_out": {
+  "file": "heron_tail_out.webm",
+  "dur": 1.8875,
+  "gain": 0.2791,
+  "src": "Free Firearm Library M_20, M_21P, M_26P, W_24P + synth: blast tail, low thump, street echo"
+ },
+ "hit": {
+  "file": "hit.webm",
+  "dur": 0.0405,
+  "gain": 0.3132,
+  "src": "freesound CC0 389692, 406277 + synth: tone"
+ },
+ "hit_head": {
+  "file": "hit_head.webm",
+  "dur": 0.1008,
+  "gain": 0.3514,
+  "src": "freesound CC0 389692 + Kenney impactMetal_light_002 + synth: tone"
+ },
+ "hurt_1": {
+  "file": "hurt_1.webm",
+  "dur": 0.3141,
+  "gain": 0.517,
+  "src": "freesound CC0 332668, 405705, 97167 + Kenney impactPunch_heavy_000 + synth: low thump"
+ },
+ "hurt_2": {
+  "file": "hurt_2.webm",
+  "dur": 0.2957,
+  "gain": 0.4766,
+  "src": "freesound CC0 332668, 405705, 97167 + Kenney impactPunch_heavy_001 + synth: low thump"
+ },
+ "impact_body_1": {
+  "file": "impact_body_1.webm",
+  "dur": 0.0895,
+  "gain": 0.704,
+  "src": "freesound CC0 405705, 413292 + Kenney impactSoft_heavy_000 + synth: low thump, noise"
+ },
+ "impact_body_2": {
+  "file": "impact_body_2.webm",
+  "dur": 0.1003,
+  "gain": 0.3718,
+  "src": "freesound CC0 405705, 413292 + Kenney impactSoft_heavy_001 + synth: low thump, noise"
+ },
+ "impact_body_3": {
+  "file": "impact_body_3.webm",
+  "dur": 0.1002,
+  "gain": 0.4673,
+  "src": "freesound CC0 405705, 413292 + Kenney impactSoft_heavy_002 + synth: low thump, noise"
+ },
+ "impact_metal_1": {
+  "file": "impact_metal_1.webm",
+  "dur": 0.1746,
+  "gain": 0.4144,
+  "src": "freesound CC0 386113 + Kenney impactMetal_medium_000 + synth: noise"
+ },
+ "impact_metal_2": {
+  "file": "impact_metal_2.webm",
+  "dur": 0.4135,
+  "gain": 0.3913,
+  "src": "freesound CC0 386111 + Kenney impactMetal_medium_001 + synth: noise, swept noise"
+ },
+ "impact_metal_3": {
+  "file": "impact_metal_3.webm",
+  "dur": 0.1453,
+  "gain": 0.5799,
+  "src": "freesound CC0 386108 + Kenney impactMetal_medium_002 + synth: noise"
+ },
+ "impact_metal_4": {
+  "file": "impact_metal_4.webm",
+  "dur": 0.415,
+  "gain": 0.4074,
+  "src": "freesound CC0 386113 + Kenney impactMetal_medium_003 + synth: noise, swept noise"
+ },
+ "impact_plaster_1": {
+  "file": "impact_plaster_1.webm",
+  "dur": 0.1711,
+  "gain": 0.4566,
+  "src": "freesound CC0 172000, 369981 + Kenney impactSoft_medium_000 + synth: noise"
+ },
+ "impact_plaster_2": {
+  "file": "impact_plaster_2.webm",
+  "dur": 0.1572,
+  "gain": 0.4315,
+  "src": "freesound CC0 172000, 369981 + Kenney impactSoft_medium_001 + synth: noise"
+ },
+ "impact_plaster_3": {
+  "file": "impact_plaster_3.webm",
+  "dur": 0.4545,
+  "gain": 0.4396,
+  "src": "freesound CC0 172000, 369981 + Kenney impactSoft_medium_002 + synth: noise"
+ },
+ "impact_stone_1": {
+  "file": "impact_stone_1.webm",
+  "dur": 0.4521,
+  "gain": 0.5102,
+  "src": "freesound CC0 369981, 389692 + Kenney impactMining_000 + synth: low thump, noise, swept noise"
+ },
+ "impact_stone_2": {
+  "file": "impact_stone_2.webm",
+  "dur": 0.4468,
+  "gain": 0.538,
+  "src": "freesound CC0 369981, 389692 + Kenney impactMining_001 + synth: low thump, noise, swept noise"
+ },
+ "impact_stone_3": {
+  "file": "impact_stone_3.webm",
+  "dur": 0.4445,
+  "gain": 0.4061,
+  "src": "freesound CC0 369981, 389692 + Kenney impactMining_002 + synth: low thump, noise, swept noise"
+ },
+ "impact_stone_4": {
+  "file": "impact_stone_4.webm",
+  "dur": 0.459,
+  "gain": 0.5447,
+  "src": "freesound CC0 369981, 389692 + Kenney impactMining_003 + synth: low thump, noise, swept noise"
+ },
+ "impact_water_1": {
+  "file": "impact_water_1.webm",
+  "dur": 0.4442,
+  "gain": 0.4218,
+  "src": "freesound CC0 164594 + synth: low thump, noise"
+ },
+ "impact_water_2": {
+  "file": "impact_water_2.webm",
+  "dur": 0.4585,
+  "gain": 0.464,
+  "src": "freesound CC0 404829 + synth: low thump, noise"
+ },
+ "impact_wood_1": {
+  "file": "impact_wood_1.webm",
+  "dur": 0.192,
+  "gain": 0.6249,
+  "src": "freesound CC0 386224, 400653 + Kenney impactWood_heavy_000 + synth: noise"
+ },
+ "impact_wood_2": {
+  "file": "impact_wood_2.webm",
+  "dur": 0.2109,
+  "gain": 0.4602,
+  "src": "freesound CC0 386223, 400653 + Kenney impactWood_heavy_001 + synth: noise"
+ },
+ "impact_wood_3": {
+  "file": "impact_wood_3.webm",
+  "dur": 0.2061,
+  "gain": 0.342,
+  "src": "freesound CC0 386224, 400653 + Kenney impactWood_heavy_002 + synth: noise"
+ },
+ "impact_wood_4": {
+  "file": "impact_wood_4.webm",
+  "dur": 0.2194,
+  "gain": 0.6173,
+  "src": "freesound CC0 386223, 400653 + Kenney impactWood_heavy_003 + synth: noise"
+ },
+ "jump_1": {
+  "file": "jump_1.webm",
+  "dur": 0.3642,
+  "gain": 0.1881,
+  "src": "freesound CC0 249922, 264653 + Kenney footstep_concrete_001"
+ },
+ "jump_2": {
+  "file": "jump_2.webm",
+  "dur": 0.3513,
+  "gain": 0.131,
+  "src": "freesound CC0 249922, 97167 + Kenney footstep_concrete_002"
+ },
+ "kill": {
+  "file": "kill.webm",
+  "dur": 0.2705,
+  "gain": 0.3943,
+  "src": "freesound CC0 389692, 405705 + Kenney impactPlate_light_001 + synth: low thump, tone"
+ },
+ "land_stone_1": {
+  "file": "land_stone_1.webm",
+  "dur": 0.3454,
+  "gain": 0.3176,
+  "src": "freesound CC0 264653, 389665, 401346, 422756, 422762, 431902 + Kenney footstep_concrete_000, footstep_concrete_003 + synth: low thump"
+ },
+ "land_stone_2": {
+  "file": "land_stone_2.webm",
+  "dur": 0.345,
+  "gain": 0.3088,
+  "src": "freesound CC0 264653, 389665, 401346, 422756, 422762, 431902 + Kenney footstep_concrete_001, footstep_concrete_004 + synth: low thump"
+ },
+ "land_wood_1": {
+  "file": "land_wood_1.webm",
+  "dur": 0.3148,
+  "gain": 0.3011,
+  "src": "freesound CC0 264653, 275252, 405112, 405114, 406273, 406277 + synth: low thump"
+ },
+ "land_wood_2": {
+  "file": "land_wood_2.webm",
+  "dur": 0.3148,
+  "gain": 0.3258,
+  "src": "freesound CC0 264653, 275252, 405112, 405114, 406272, 406276 + synth: low thump"
+ },
+ "lose": {
+  "file": "lose.webm",
+  "dur": 5.0014,
+  "gain": 0.2791,
+  "src": "VSCO-2-CE BKCtbss_SusVib_As0_v1_rr1, BKCtbss_SusVib_D1_v1_rr1, ViolaEns_susvib_D3_v1_1, ViolaEns_susvib_F3_v1_1, bdrum_pp_1, cello_susvib_A2_v1_1, cello_susvib_D2_v1_1, cello_susvib_F2_v1_1, cello_susvib_G1_v1_1 + synth: hall reverb"
+ },
+ "mag_in": {
+  "file": "mag_in.webm",
+  "dur": 0.507,
+  "gain": 0.2791,
+  "src": "Free Firearm Library D_4 + freesound CC0 97167"
+ },
+ "mag_out": {
+  "file": "mag_out.webm",
+  "dur": 0.4966,
+  "gain": 0.2488,
+  "src": "Free Firearm Library D_5 + freesound CC0 97167"
+ },
+ "match_start": {
+  "file": "match_start.webm",
+  "dur": 2.5212,
+  "gain": 0.3514,
+  "src": "VSCO-2-CE BKCtbss_SusVib_D1_v1_rr1, MOHorn_sus_A2_v3_1, MOHorn_sus_D2_v3_1, Timpani2_Hit_v3_rr1_Sum, Tuba3_sus_Ds1_v3_rr1_Mid, bdrum_f_1, tenortbn_sus_As1_v3_1 + synth: hall reverb"
+ },
+ "pickup_1": {
+  "file": "pickup_1.webm",
+  "dur": 0.2912,
+  "gain": 0.1756,
+  "src": "Free Firearm Library D_14 + freesound CC0 264653 + Kenney impactMetal_light_002"
+ },
+ "pickup_2": {
+  "file": "pickup_2.webm",
+  "dur": 0.305,
+  "gain": 0.1767,
+  "src": "Free Firearm Library M_7 + freesound CC0 60381 + Kenney impactMetal_light_003"
+ },
+ "pin_pull": {
+  "file": "pin_pull.webm",
+  "dur": 0.1901,
+  "gain": 0.2488,
+  "src": "Free Firearm Library D_14 + freesound CC0 147589, 259553 + synth: tone"
+ },
+ "pistol_mag_in": {
+  "file": "pistol_mag_in.webm",
+  "dur": 0.1948,
+  "gain": 0.2217,
+  "src": "Free Firearm Library X_4"
+ },
+ "pistol_mag_out": {
+  "file": "pistol_mag_out.webm",
+  "dur": 0.2548,
+  "gain": 0.1976,
+  "src": "Free Firearm Library X_5"
+ },
+ "shell_drop_1": {
+  "file": "shell_drop_1.webm",
+  "dur": 0.4737,
+  "gain": 0.135,
+  "src": "freesound CC0 235903, 337233 + Kenney impactGeneric_light_000, impactGeneric_light_002"
+ },
+ "shell_drop_2": {
+  "file": "shell_drop_2.webm",
+  "dur": 0.5647,
+  "gain": 0.1825,
+  "src": "freesound CC0 235903, 337233 + Kenney impactGeneric_light_001, impactGeneric_light_003"
+ },
+ "shell_in_1": {
+  "file": "shell_in_1.webm",
+  "dur": 0.5373,
+  "gain": 0.2244,
+  "src": "Free Firearm Library O_3"
+ },
+ "shell_in_2": {
+  "file": "shell_in_2.webm",
+  "dur": 0.5239,
+  "gain": 0.1951,
+  "src": "Free Firearm Library O_3"
+ },
+ "shell_in_3": {
+  "file": "shell_in_3.webm",
+  "dur": 0.4958,
+  "gain": 0.249,
+  "src": "Free Firearm Library O_3"
+ },
+ "skua_1": {
+  "file": "skua_1.webm",
+  "dur": 0.8258,
+  "gain": 0.813,
+  "src": "Free Firearm Library N_26P, N_30P, O_17P, O_21P + synth: blast tail, low thump"
+ },
+ "skua_2": {
+  "file": "skua_2.webm",
+  "dur": 0.8213,
+  "gain": 0.7613,
+  "src": "Free Firearm Library N_30P, O_17P, O_21P + synth: blast tail, low thump"
+ },
+ "skua_far_1": {
+  "file": "skua_far_1.webm",
+  "dur": 1.4573,
+  "gain": 0.4898,
+  "src": "Free Firearm Library N_26P + synth: low thump, street echo"
+ },
+ "skua_far_2": {
+  "file": "skua_far_2.webm",
+  "dur": 1.4108,
+  "gain": 0.503,
+  "src": "Free Firearm Library O_17P + synth: low thump, street echo"
+ },
+ "skua_pump_back": {
+  "file": "skua_pump_back.webm",
+  "dur": 0.228,
+  "gain": 0.3132,
+  "src": "Free Firearm Library O_4"
+ },
+ "skua_pump_fwd": {
+  "file": "skua_pump_fwd.webm",
+  "dur": 0.2578,
+  "gain": 0.3132,
+  "src": "Free Firearm Library O_5"
+ },
+ "skua_tail_out": {
+  "file": "skua_tail_out.webm",
+  "dur": 1.6682,
+  "gain": 0.2791,
+  "src": "Free Firearm Library N_26P, N_30P, O_17P, O_21P + synth: blast tail, low thump, street echo"
+ },
+ "slide_rack": {
+  "file": "slide_rack.webm",
+  "dur": 0.3233,
+  "gain": 0.2791,
+  "src": "Free Firearm Library X_11, X_8"
+ },
+ "smoke_hiss": {
+  "file": "smoke_hiss.webm",
+  "dur": 4.2,
+  "gain": 0.1399,
+  "loop": true,
+  "loopStart": 0.031646,
+  "loopEnd": 4.031646,
+  "src": "freesound CC0 425046 + synth: noise"
+ },
+ "smoke_pop": {
+  "file": "smoke_pop.webm",
+  "dur": 0.6683,
+  "gain": 0.4424,
+  "src": "Free Firearm Library D_12 + freesound CC0 401609 + synth: low thump, noise"
+ },
+ "step_gravel_1": {
+  "file": "step_gravel_1.webm",
+  "dur": 0.2715,
+  "gain": 0.1651,
+  "src": "freesound CC0 353799, 401346 + Kenney footstep_concrete_000 + synth: low thump, noise"
+ },
+ "step_gravel_2": {
+  "file": "step_gravel_2.webm",
+  "dur": 0.2454,
+  "gain": 0.2049,
+  "src": "freesound CC0 353799, 401346 + Kenney footstep_concrete_001 + synth: low thump, noise"
+ },
+ "step_gravel_3": {
+  "file": "step_gravel_3.webm",
+  "dur": 0.2342,
+  "gain": 0.1887,
+  "src": "freesound CC0 353799, 401346 + Kenney footstep_concrete_002 + synth: low thump, noise"
+ },
+ "step_gravel_4": {
+  "file": "step_gravel_4.webm",
+  "dur": 0.2392,
+  "gain": 0.2291,
+  "src": "freesound CC0 353799, 401346 + Kenney footstep_concrete_003 + synth: low thump, noise"
+ },
+ "step_gravel_5": {
+  "file": "step_gravel_5.webm",
+  "dur": 0.2468,
+  "gain": 0.2143,
+  "src": "freesound CC0 353799, 401346 + Kenney footstep_concrete_004 + synth: low thump, noise"
+ },
+ "step_gravel_6": {
+  "file": "step_gravel_6.webm",
+  "dur": 0.2427,
+  "gain": 0.1899,
+  "src": "freesound CC0 353799, 401346 + Kenney footstep_concrete_000 + synth: low thump, noise"
+ },
+ "step_metal_1": {
+  "file": "step_metal_1.webm",
+  "dur": 0.2864,
+  "gain": 0.181,
+  "src": "freesound CC0 39473, 421147 + Kenney impactMetal_light_000 + synth: low thump"
+ },
+ "step_metal_2": {
+  "file": "step_metal_2.webm",
+  "dur": 0.2891,
+  "gain": 0.2006,
+  "src": "freesound CC0 39473, 421134, 421147 + Kenney impactMetal_light_001 + synth: low thump"
+ },
+ "step_metal_3": {
+  "file": "step_metal_3.webm",
+  "dur": 0.2911,
+  "gain": 0.1941,
+  "src": "freesound CC0 39473, 421147 + Kenney impactMetal_light_002 + synth: low thump"
+ },
+ "step_metal_4": {
+  "file": "step_metal_4.webm",
+  "dur": 0.2941,
+  "gain": 0.2176,
+  "src": "freesound CC0 39473, 421134, 421147 + Kenney impactMetal_light_003 + synth: low thump"
+ },
+ "step_metal_5": {
+  "file": "step_metal_5.webm",
+  "dur": 0.2891,
+  "gain": 0.2319,
+  "src": "freesound CC0 39473, 421147 + Kenney impactMetal_light_004 + synth: low thump"
+ },
+ "step_metal_6": {
+  "file": "step_metal_6.webm",
+  "dur": 0.2895,
+  "gain": 0.1674,
+  "src": "freesound CC0 39473, 421134, 421147 + Kenney impactMetal_light_000 + synth: low thump"
+ },
+ "step_stone_1": {
+  "file": "step_stone_1.webm",
+  "dur": 0.1464,
+  "gain": 0.1884,
+  "src": "freesound CC0 401346, 422756, 422762 + Kenney footstep_concrete_000 + synth: low thump"
+ },
+ "step_stone_2": {
+  "file": "step_stone_2.webm",
+  "dur": 0.1668,
+  "gain": 0.1545,
+  "src": "freesound CC0 401346, 422756, 431902 + Kenney footstep_concrete_001 + synth: low thump"
+ },
+ "step_stone_3": {
+  "file": "step_stone_3.webm",
+  "dur": 0.1699,
+  "gain": 0.195,
+  "src": "freesound CC0 401346, 422756, 431902 + Kenney footstep_concrete_002 + synth: low thump"
+ },
+ "step_stone_4": {
+  "file": "step_stone_4.webm",
+  "dur": 0.1656,
+  "gain": 0.1804,
+  "src": "freesound CC0 401346, 422762, 431902 + Kenney footstep_concrete_003 + synth: low thump"
+ },
+ "step_stone_5": {
+  "file": "step_stone_5.webm",
+  "dur": 0.1611,
+  "gain": 0.2188,
+  "src": "freesound CC0 401346, 422762, 431902 + Kenney footstep_concrete_004 + synth: low thump"
+ },
+ "step_stone_6": {
+  "file": "step_stone_6.webm",
+  "dur": 0.1665,
+  "gain": 0.1332,
+  "src": "freesound CC0 401346, 422756, 431902 + Kenney footstep_concrete_000 + synth: low thump"
+ },
+ "step_tile_1": {
+  "file": "step_tile_1.webm",
+  "dur": 0.2074,
+  "gain": 0.2075,
+  "src": "freesound CC0 32635, 371015 + Kenney impactPlate_light_000 + synth: low thump"
+ },
+ "step_tile_2": {
+  "file": "step_tile_2.webm",
+  "dur": 0.2141,
+  "gain": 0.1592,
+  "src": "freesound CC0 32638, 371015 + Kenney impactPlate_light_001 + synth: low thump"
+ },
+ "step_tile_3": {
+  "file": "step_tile_3.webm",
+  "dur": 0.2101,
+  "gain": 0.21,
+  "src": "freesound CC0 32639, 371015 + Kenney impactPlate_light_002 + synth: low thump"
+ },
+ "step_tile_4": {
+  "file": "step_tile_4.webm",
+  "dur": 0.21,
+  "gain": 0.1657,
+  "src": "freesound CC0 32642, 371015 + Kenney impactPlate_light_003 + synth: low thump"
+ },
+ "step_tile_5": {
+  "file": "step_tile_5.webm",
+  "dur": 0.2091,
+  "gain": 0.1588,
+  "src": "freesound CC0 32643, 371015 + Kenney impactPlate_light_004 + synth: low thump"
+ },
+ "step_tile_6": {
+  "file": "step_tile_6.webm",
+  "dur": 0.2194,
+  "gain": 0.1634,
+  "src": "freesound CC0 32644, 371015 + Kenney impactPlate_light_000 + synth: low thump"
+ },
+ "step_wood_1": {
+  "file": "step_wood_1.webm",
+  "dur": 0.1899,
+  "gain": 0.2219,
+  "src": "freesound CC0 405112, 405114, 406277 + synth: low thump"
+ },
+ "step_wood_2": {
+  "file": "step_wood_2.webm",
+  "dur": 0.2048,
+  "gain": 0.2256,
+  "src": "freesound CC0 405112, 405114, 406276 + synth: low thump"
+ },
+ "step_wood_3": {
+  "file": "step_wood_3.webm",
+  "dur": 0.1907,
+  "gain": 0.1615,
+  "src": "freesound CC0 405112, 405114, 406275 + synth: low thump"
+ },
+ "step_wood_4": {
+  "file": "step_wood_4.webm",
+  "dur": 0.204,
+  "gain": 0.1813,
+  "src": "freesound CC0 405112, 405114, 406273 + synth: low thump"
+ },
+ "step_wood_5": {
+  "file": "step_wood_5.webm",
+  "dur": 0.191,
+  "gain": 0.1971,
+  "src": "freesound CC0 405112, 405114, 406272 + synth: low thump"
+ },
+ "step_wood_6": {
+  "file": "step_wood_6.webm",
+  "dur": 0.1953,
+  "gain": 0.206,
+  "src": "freesound CC0 405112, 405114, 406276 + synth: low thump"
+ },
+ "tern_1": {
+  "file": "tern_1.webm",
+  "dur": 0.3945,
+  "gain": 0.4963,
+  "src": "Free Firearm Library N_26P, X_17, X_31P, X_39P, X_40 + synth: blast tail, low thump"
+ },
+ "tern_2": {
+  "file": "tern_2.webm",
+  "dur": 0.4004,
+  "gain": 0.4947,
+  "src": "Free Firearm Library N_26P, X_17, X_31P, X_39P, X_40 + synth: blast tail, low thump"
+ },
+ "tern_3": {
+  "file": "tern_3.webm",
+  "dur": 0.3789,
+  "gain": 0.4982,
+  "src": "Free Firearm Library N_26P, X_17, X_31P, X_39P, X_40 + synth: blast tail, low thump"
+ },
+ "tern_far_1": {
+  "file": "tern_far_1.webm",
+  "dur": 1.0369,
+  "gain": 0.3108,
+  "src": "Free Firearm Library X_31P + synth: low thump, street echo"
+ },
+ "tern_far_2": {
+  "file": "tern_far_2.webm",
+  "dur": 1.014,
+  "gain": 0.3157,
+  "src": "Free Firearm Library X_31P + synth: low thump, street echo"
+ },
+ "tern_tail_out": {
+  "file": "tern_tail_out.webm",
+  "dur": 1.2764,
+  "gain": 0.1761,
+  "src": "Free Firearm Library N_26P, X_17, X_31P, X_39P, X_40 + synth: blast tail, low thump, street echo"
+ },
+ "throw": {
+  "file": "throw.webm",
+  "dur": 0.383,
+  "gain": 0.1761,
+  "src": "freesound CC0 389170, 389690, 97167"
+ },
+ "ui_move": {
+  "file": "ui_move.webm",
+  "dur": 0.028,
+  "gain": 0.0701,
+  "src": "freesound CC0 406272"
+ },
+ "ui_ok": {
+  "file": "ui_ok.webm",
+  "dur": 0.1291,
+  "gain": 0.1399,
+  "src": "Free Firearm Library X_18 + freesound CC0 406273, 406276"
+ },
+ "whizz_1": {
+  "file": "whizz_1.webm",
+  "dur": 0.206,
+  "gain": 0.7265,
+  "src": "Free Firearm Library X_30 + synth: noise, swept noise"
+ },
+ "whizz_2": {
+  "file": "whizz_2.webm",
+  "dur": 0.2248,
+  "gain": 0.5951,
+  "src": "Free Firearm Library X_30 + synth: noise, swept noise"
+ },
+ "whizz_3": {
+  "file": "whizz_3.webm",
+  "dur": 0.2237,
+  "gain": 0.5604,
+  "src": "Free Firearm Library X_30 + freesound CC0 389690 + synth: noise, swept noise"
+ },
+ "whizz_4": {
+  "file": "whizz_4.webm",
+  "dur": 0.2276,
+  "gain": 0.3971,
+  "src": "Free Firearm Library X_30 + freesound CC0 389690 + synth: noise, swept noise"
+ },
+ "win": {
+  "file": "win.webm",
+  "dur": 5.5193,
+  "gain": 0.4424,
+  "src": "VSCO-2-CE BKCtbss_SusVib_As0_v1_rr1, BKCtbss_SusVib_D1_v1_rr1, MOHorn_sus_A2_v3_1, MOHorn_sus_C3_v3_1, MOHorn_sus_F2_v3_1, Timpani2_Hit_v3_rr1_Sum, Tuba3_sus_As0_v3_rr1_Mid, Tuba3_sus_Ds1_v3_rr1_Mid, ViolaEns_susvib_A3_v1_1, ViolaEns_susvib_F3_v1_1, cello_susvib_G1_v1_1, susp_hit_softmall_roll2_cresc, tenortbn_sus_As1_v3_1, tenortbn_sus_F1_v3_1 + synth: hall reverb"
+ },
+ "zone_warn": {
+  "file": "zone_warn.webm",
+  "dur": 2.8232,
+  "gain": 0.2791,
+  "src": "freesound CC0 99630 + synth: street echo"
+ }
+}
