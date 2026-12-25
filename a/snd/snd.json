@@ -104,6 +104,36 @@
   "gain": 0.1107,
   "src": "freesound CC0 337233, 406272, 406275"
  },
+ "chute_fall": {
+  "file": "chute_fall.webm",
+  "dur": 1.1665,
+  "gain": 0.2512,
+  "src": "97167, 97171, 264653"
+ },
+ "chute_flap_1": {
+  "file": "chute_flap_1.webm",
+  "dur": 1.4476,
+  "gain": 0.2277,
+  "src": "synthetic cloth, 97171 (jacket)"
+ },
+ "chute_flap_2": {
+  "file": "chute_flap_2.webm",
+  "dur": 1.4119,
+  "gain": 0.2322,
+  "src": "synthetic cloth, 97171 (jacket)"
+ },
+ "chute_flap_3": {
+  "file": "chute_flap_3.webm",
+  "dur": 1.4255,
+  "gain": 0.2122,
+  "src": "synthetic cloth, 97171 (jacket)"
+ },
+ "chute_open": {
+  "file": "chute_open.webm",
+  "dur": 1.5164,
+  "gain": 0.4467,
+  "src": "FSD50K 97167, 97171 (jackets), synthetic cloth"
+ },
  "cloth_1": {
   "file": "cloth_1.webm",
   "dur": 0.3945,
@@ -127,6 +157,24 @@
   "dur": 0.3252,
   "gain": 0.0826,
   "src": "freesound CC0 264653"
+ },
+ "crate_land": {
+  "file": "crate_land.webm",
+  "dur": 0.6278,
+  "gain": 0.7943,
+  "src": "Kenney impactWood_heavy, impactMetal_heavy, impactPlate_heavy, 275252 (dock), synthetic low thump"
+ },
+ "crate_latch": {
+  "file": "crate_latch.webm",
+  "dur": 0.1319,
+  "gain": 0.3548,
+  "src": "FreeFirearm D_14, M_7, Kenney impactMetal_light"
+ },
+ "crate_open": {
+  "file": "crate_open.webm",
+  "dur": 0.9905,
+  "gain": 0.5623,
+  "src": "389698 (old door), 402523, Kenney impactPlank, impactMetal, synthetic air"
  },
  "door_close_1": {
   "file": "door_close_1.webm",
@@ -602,6 +650,30 @@
   "gain": 0.1976,
   "src": "Free Firearm Library X_5"
  },
+ "rare": {
+  "file": "rare.webm",
+  "dur": 1.2413,
+  "gain": 0.3981,
+  "src": "Kenney impactBell_heavy, real tower bell 2 octaves up"
+ },
+ "roll_1": {
+  "file": "roll_1.webm",
+  "dur": 0.0567,
+  "gain": 0.1501,
+  "src": "406272, 406273 (wood taps)"
+ },
+ "roll_2": {
+  "file": "roll_2.webm",
+  "dur": 0.0571,
+  "gain": 0.1629,
+  "src": "406272, 406273 (wood taps)"
+ },
+ "roll_3": {
+  "file": "roll_3.webm",
+  "dur": 0.0574,
+  "gain": 0.1628,
+  "src": "406272, 406273 (wood taps)"
+ },
  "shell_drop_1": {
   "file": "shell_drop_1.webm",
   "dur": 0.4737,
@@ -694,6 +766,12 @@
   "dur": 0.6683,
   "gain": 0.4424,
   "src": "Free Firearm Library D_12 + freesound CC0 401609 + synth: low thump, noise"
+ },
+ "stamp": {
+  "file": "stamp.webm",
+  "dur": 0.4161,
+  "gain": 0.631,
+  "src": "Kenney impactPlank, impactSoft, 402523, synthetic low thump"
  },
  "step_gravel_1": {
   "file": "step_gravel_1.webm",
