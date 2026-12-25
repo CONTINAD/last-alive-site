@@ -1,6 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>LAST ALIVE</title><meta name="description" content="Thirty go in. One walks out. A first person last one standing game in your browser."><link rel="icon" href="./mark.svg" type="image/svg+xml"><meta property="og:title" content="LAST ALIVE"><meta property="og:description" content="Thirty go in. One walks out. Play it in your browser."><meta property="og:image" content="https://continad.github.io/last-alive-site/card.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#12191c">
-  <script type="module" crossorigin src="./assets/index-HyfkJSpt.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DgL6LN_s.css">
+  <script type="module" crossorigin src="./assets/index-C51MzIXJ.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/home-dZlCUvet.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DNbRN3DG.css">
 </head><body class="home"><canvas id="c"></canvas><div id="pre" style="background-image:url(data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACQAwCdASogAA4APp1KnEmlpKKhMAgAsBOJQBYjUAAf+EY5OhgAAPcp7DGvU7G1hG0Znmx1KOsT41sKWS3xAp7ZihF9v/eONf3flA3EAsdv6iQeTFYjluFoJNbgql46rAVGYRmsIAA=)"></div><canvas id="far"></canvas><canvas id="dots" aria-hidden="true"></canvas>
 <main id="pg">
 <section class="harbour"><div class="w"><h1 class="vh">LAST ALIVE</h1><div class="bar"><p class="bl">Thirty go in.<br>One walks out.</p><i></i><div class="br"><button id="b-rng">Range</button><button id="b-kit">Locker</button><button id="b-set">Settings</button></div></div></div></section>
@@ -11,7 +12,7 @@
 <section class="air"><div class="w"><p class="cap">still in after four minutes</p></div></section>
 <section class="ear"><div class="w"><h2 class="say">Listen.</h2><div id="ear"><button id="ear-go">Play the steps</button><div class="pick" role="group" aria-label="Where are they?"><button data-d="0">Left</button><button data-d="1">Above</button><button data-d="2">Right</button></div><p role="status"></p></div></div></section>
 <section><div class="w"><h2 class="say">Four left.</h2></div></section>
-<section class="air one"><div class="w"><p class="cap">walks out<small>You play against 29 computer players, with a mouse and a keyboard.</small></p></div></section>
+<section class="air one"><div class="w"><p class="cap">walks out<small><span class="off">You play against 29 computer players, with a mouse and a keyboard.</span><span class="onl">You play against everybody who is here. Computer players take the empty places.</span></small></p></div></section>
 </main>
 <div id="num" role="img" aria-label="30 alive"><i><b><u>0</u><u>1</u><u>2</u><u>3</u><u>4</u><u>5</u><u>6</u><u>7</u><u>8</u><u>9</u></b></i><i><b><u>0</u><u>1</u><u>2</u><u>3</u><u>4</u><u>5</u><u>6</u><u>7</u><u>8</u><u>9</u></b></i><span>alive</span></div>
 <button class="ring" id="play" disabled aria-label="Loading"><b></b></button>
@@ -24,7 +25,7 @@
 <label for="s-bright">Brightness</label><input id="s-bright" type="range" min=".7" max="1.6" step=".05"><output></output>
 <label for="s-vol">Volume</label><input id="s-vol" type="range" min="0" max="1" step=".01"><output></output>
 <label for="s-q">Picture</label><select id="s-q"><option value="-1">Automatic</option><option value="2">High</option><option value="1">Medium</option><option value="0">Low</option></select><i></i>
-<label for="s-lvl">Computer players</label><select id="s-lvl"><option value="0">Relaxed</option><option value="1">Mixed</option><option value="2">Sharp</option></select><i></i>
+<label class="off" for="s-lvl">Computer players</label><select class="off" id="s-lvl"><option value="0">Relaxed</option><option value="1">Mixed</option><option value="2">Sharp</option></select><i class="off"></i>
 <label for="s-full">Fill the screen</label><input id="s-full" type="checkbox"><i></i>
 <span>Crosshair</span><button class="lnk" id="b-x">Change it</button><i></i></div>
 <div class="keys"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span><b>Move</b><span><kbd>Shift</kbd></span><b>Run</b><span><kbd>V</kbd></span><b>Walk quietly</b><span><kbd>C</kbd></span><b>Crouch</b><span><kbd>Q</kbd><kbd>E</kbd></span><b>Lean</b><span><kbd>F</kbd></span><b>Take, open</b><span><kbd>R</kbd></span><b>Reload</b><span><kbd>X</kbd></span><b>Bandage</b><span><kbd>1</kbd><kbd>6</kbd></span><b>Guns, throwables</b><span><kbd>Tab</kbd></span><b>Map</b></div></div><div class="bar"><i></i><button class="ring" data-back><b>Done</b></button><i></i></div></section>
